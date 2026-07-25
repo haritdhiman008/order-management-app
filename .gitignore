@@ -39,3 +39,22 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# AI assistant files
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Logs
+*.log
+logs/
+
+# Coverage
+coverage/
+
+# OS files
+Thumbs.db
+
+# Backend
+backend/node_modules/
+backend/.env
