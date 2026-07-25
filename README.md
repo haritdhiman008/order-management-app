@@ -283,7 +283,7 @@ After deduplication: [
 After deploying the backend to Render, replace the local API URL with your deployed URL:
 
 ```
-https://<your-render-backend-url>
+https://order-management-app-vda9.onrender.com
 ```
 
 Update the `BASE_URL` in `src/api/ordersApi.js` to point to the deployed Render backend URL instead of `localhost`.
@@ -345,7 +345,7 @@ npm run ios        # iOS simulator
 | Android Emulator | `http://10.0.2.2:3001` | Auto-configured in `ordersApi.js` |
 | iOS Simulator | `http://localhost:3001` | Auto-configured in `ordersApi.js` |
 | Physical Device (dev) | `http://<your-local-ip>:3001` | Replace `BASE_URL` in `src/api/ordersApi.js` with your computer's local IP (e.g., `192.168.1.x`) |
-| Production / Submission | `https://<your-render-url>` | Replace `BASE_URL` in `src/api/ordersApi.js` with your deployed Render backend URL |
+| Production / Submission | `https://order-management-app-vda9.onrender.com` | Replace `BASE_URL` in `src/api/ordersApi.js` with your deployed Render backend URL |
 
 > **Note:** To find your local IP on Windows, run `ipconfig` in a terminal and look for your IPv4 address.
 

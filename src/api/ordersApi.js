@@ -1,21 +1,24 @@
 /**
  * API Service — Axios instance and order API calls.
  *
- * Base URL is configurable for different environments:
- * - Android emulator: http://10.0.2.2:3001
- * - iOS simulator:    http://localhost:3001
- * - Physical device:  http://<your-local-ip>:3001
+ * Base URL configuration:
+ * - Production/Submission: Uses the deployed Render backend URL
+ * - Local development:     Uncomment the Platform.select block below
+ *                          and comment out the production URL
  */
 
 import axios from 'axios';
-import { Platform } from 'react-native';
+// import { Platform } from 'react-native';
 
-// Use 10.0.2.2 for Android emulator, localhost for iOS/web
-const BASE_URL = Platform.select({
-  android: 'http://10.0.2.2:3001',
-  ios: 'http://localhost:3001',
-  default: 'http://localhost:3001',
-});
+// ── Production URL (Render deployment) ──────────────────────
+const BASE_URL = 'https://order-management-app-vda9.onrender.com';
+
+// ── Local Development URL (uncomment for local backend) ─────
+// const BASE_URL = Platform.select({
+//   android: 'http://10.0.2.2:3001',
+//   ios: 'http://localhost:3001',
+//   default: 'http://localhost:3001',
+// });
 
 const api = axios.create({
   baseURL: BASE_URL,
