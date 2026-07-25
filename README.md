@@ -404,20 +404,21 @@ eas build --platform android --profile production
 
 ## 📸 Screenshots
 
-### Orders List
-![Orders List](screenshots/orders-list.png)
+| Home (All Orders) | Search |
+| :---: | :---: |
+| ![Home](screenshots/01-all-orders.jpeg) | ![Search](screenshots/02-search-orders.jpeg) |
 
-### Search & Filtering
-![Search and Filtering](screenshots/search-filtering.png)
+| Pending | Processing |
+| :---: | :---: |
+| ![Pending](screenshots/03-pending-orders.jpeg) | ![Processing](screenshots/04-processing-orders.jpeg) |
 
-### Order Details
-![Order Details](screenshots/order-details.png)
+| Delivered | Cancelled |
+| :---: | :---: |
+| ![Delivered](screenshots/05-delivered-orders.jpeg) | ![Cancelled](screenshots/07-cancelled-orders.jpeg) |
 
-### Update Status
-![Update Status](screenshots/update-status.png)
-
-### Settings
-![Settings](screenshots/settings.png)
+| Settings (Light) | Settings (Dark) |
+| :---: | :---: |
+| ![Settings Light](screenshots/08-settings-light.jpeg) | ![Settings Dark](screenshots/09-settings-dark.jpeg) |
 
 ---
 
