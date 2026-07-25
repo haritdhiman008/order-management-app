@@ -11,7 +11,7 @@ import axios from 'axios';
 // import { Platform } from 'react-native';
 
 // ── Production URL (Render deployment) ──────────────────────
-const BASE_URL = 'https://order-management-app-vda9.onrender.com';
+const BASE_URL = 'https://order-management-app-vdd9.onrender.com';
 
 // ── Local Development URL (uncomment for local backend) ─────
 // const BASE_URL = Platform.select({

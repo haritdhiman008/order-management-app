@@ -406,19 +406,19 @@ eas build --platform android --profile production
 
 | Home (All Orders) | Search |
 | :---: | :---: |
-| ![Home](screenshots/01-all-orders.jpeg) | ![Search](screenshots/02-search-orders.jpeg) |
+| ![Home](screenshots/01-home.png) | ![Search](screenshots/02-search-orders.png) |
 
 | Pending | Processing |
 | :---: | :---: |
-| ![Pending](screenshots/03-pending-orders.jpeg) | ![Processing](screenshots/04-processing-orders.jpeg) |
+| ![Pending](screenshots/03-pending-orders.png) | ![Processing](screenshots/04-processing-orders.png) |
 
 | Delivered | Cancelled |
 | :---: | :---: |
-| ![Delivered](screenshots/05-delivered-orders.jpeg) | ![Cancelled](screenshots/07-cancelled-orders.jpeg) |
+| ![Delivered](screenshots/05-delivered-orders.png) | ![Cancelled](screenshots/06-cancelled-orders.png) |
 
 | Settings (Light) | Settings (Dark) |
 | :---: | :---: |
-| ![Settings Light](screenshots/08-settings-light.jpeg) | ![Settings Dark](screenshots/09-settings-dark.jpeg) |
+| ![Settings Light](screenshots/07-settings-light.png) | ![Settings Dark](screenshots/08-settings-dark.png) |
 
 ---
 
@@ -451,11 +451,11 @@ eas build --platform android --profile production
 
 ## 🤖 AI Usage Disclosure
 
-This project used AI tools during development:
+This project was developed with the assistance of AI tools (Claude, ChatGPT and Gemini).
 
-- **Claude and ChatGPT** were used for brainstorming architecture decisions, reviewing implementation patterns, debugging assistance, and documentation drafting.
-- The project was **manually configured, coded, tested, debugged, and verified** before submission.
-- All final decisions regarding architecture, code structure, and testing were made by me.
+I configured the project, reviewed the generated code, integrated different modules, fixed bugs, tested the application, deployed the backend on Render, and verified the final implementation before submission.
+
+All final implementation decisions and project integration were performed by me.
 
 ---
 
